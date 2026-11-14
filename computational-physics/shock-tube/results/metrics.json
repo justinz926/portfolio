@@ -1,0 +1,9 @@
+{
+  "N": 200,
+  "time": 0.2,
+  "min_density": 0.125,
+  "min_internal_energy": 1.7702827528031806,
+  "density_L1": 0.003540558118344042,
+  "specific_internal_energy_L1": 0.015796859228992623,
+  "velocity_L1": 0.005920084078503129
+}

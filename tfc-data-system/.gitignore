@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+Allocations.xlsx
+Clubs.xlsx
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

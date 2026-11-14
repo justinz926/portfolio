@@ -1,0 +1,7 @@
+Club Name,Item,Cost Per Unit,Quantity,Allocation,Guideline,File Name,Meeting Date,Meeting Number,Year,Guideline Section,Club Category,Fixed,Fixed Guideline
+Demo Robotics Club,Workshop materials,25,8,200,Equipment,demo_001,2024-09-10,1,24/25,Equipment,Academic,,
+Demo Outdoor Club,First aid supplies,30,5,150,Fixed allocation,demo_002,2024-09-10,1,24/25,Fixed,Recreation,Fixed,Fixed
+Demo Music Club,Rehearsal supplies,20,6,120,Programming,demo_003,2024-10-08,2,24/25,Programming,Arts,,
+Demo Robotics Club,Team social,10,10,100,Bonding,demo_004,2024-10-08,2,24/25,Bonding,Academic,,
+Demo Outdoor Club,Trip supplies,40,4,160,Programming,demo_005,2024-11-12,3,24/25,Programming,Recreation,,
+Demo Music Club,Event equipment,50,6,300,Equipment,demo_006,2024-11-12,3,24/25,Equipment,Arts,,

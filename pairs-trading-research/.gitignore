@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+price_cache/
+*.parquet
+reference.csv
+final_candidate_pairs.csv
+strategy/backtest/results/
+.pytest_cache/
